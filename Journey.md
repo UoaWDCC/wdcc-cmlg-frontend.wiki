@@ -1,4 +1,4 @@
-# First Sprint (29th April~ 9th May)
+# First Sprint (29th April ~ 9th May)
 
 ## What we did
 * Put all the UI elements on the searching page. The table, the searching text field.
