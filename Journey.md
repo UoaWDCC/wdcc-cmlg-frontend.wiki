@@ -2,8 +2,8 @@
 
 ## What we did
 * Put all the UI elements on the searching page. The table, the searching text field.
-* Enable the instance searching in the table for prefixes.
-* Enable languages(columns) the user chooses. 
+* Enable the instance searching for prefixes in the translation table.
+* Enable display the languages(columns) that the user chooses. 
 
 ## What we will do
 * The design of the homepage.
