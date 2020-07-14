@@ -21,6 +21,8 @@
 ## What we did
 * Enable change the CSS of the MUI table.
 * Enable the fixed the first column.
+* Testing the responsive design.
+* Fixed the bug of responsible design with the help of the backend team.
 
 ## What we will do
 * Rather than use the MUI table that provided us, we will use plain HTML/CSS and react framework to write the frontend.
