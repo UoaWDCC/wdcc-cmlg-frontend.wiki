@@ -42,7 +42,7 @@
 
 ***
 
-The project stopped due to the final exams. 
+## The project stopped due to the final exams. 
 
 ***
 
