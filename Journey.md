@@ -17,8 +17,31 @@
 * [JSON ](https://www.w3schools.com/js/js_json_intro.asp)
 
 
-# Second Sprint ()
+# Second Sprint (23th May ~ 30th May)
 ##What we did
+* Enable change the CSS of the MUI table.
+* Enable the fixed the first column.
+
+##What we will do
+* Rather than use the MUI table that provided us, we will use plain HTML/CSS and react framework to write the frontend.
+* Did presentation to the client.
+
+# Third Sprint (6th June ~ 13th June)
+##What we did
+* Deployed the frontend.
+* Finished the MVP and had a presentation to the client.
+* Received the feedback from the client. 
+* Decided the future plan of the developing. 
+
+##What we will do
+* Start offline developing.
+* All members will work on the frontend to learn the HTML, CSS and react.
+
+The project stopped due to the final exams. 
+
+# Fourth Sprint( 4th July ~ 18th July)
+##What we did
+* Divided the project into three stories. And each story will have a small team to finish it. 
 
 ##What we will do
 
