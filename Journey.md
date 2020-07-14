@@ -37,7 +37,13 @@
 * Start offline developing.
 * All members will work on the frontend to learn the HTML, CSS and react.
 
+
+***
+
 The project stopped due to the final exams. 
+
+***
+
 
 # Fourth Sprint( 4th July ~ 18th July)
 ## What we did
