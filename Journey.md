@@ -17,7 +17,7 @@
 * [JSON ](https://www.w3schools.com/js/js_json_intro.asp)
 
 
-# Second Sprint (23th May ~ 30th May)
+# Second Sprint (23th May ~ 6th July)
 ## What we did
 * Enable change the CSS of the MUI table.
 * Enable the fixed the first column.
@@ -28,7 +28,7 @@
 * Rather than use the MUI table that provided us, we will use plain HTML/CSS and react framework to write the frontend.
 * Did presentation to the client.
 
-# Third Sprint (6th June ~ 13th June)
+# Third Sprint (13th June ~ 27th June)
 ## What we did
 * Deployed the frontend.
 * Finished the MVP and had a presentation to the client.
