@@ -27,7 +27,7 @@ The BackEnd API is used only in the SearchPage, to restrive all the data from th
 * pageRows indicate we get all the data from the backend.
 
 ```
-let url = https://cmlgbackend.wdcc.co.nz/api/translations?sequence=' + sequenceTime + pageRows=all
+let url = https://cmlgbackend.wdcc.co.nz/api/translations?sequence= + sequenceTime + pageRows=all
  
 if ( this.state.word !== '' ) {
     // add search words if had
