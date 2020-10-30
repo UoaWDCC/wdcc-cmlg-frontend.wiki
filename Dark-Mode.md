@@ -1,5 +1,3 @@
-# Dark Mode 
-This page will show how the dark mode will look like. 
 
 ## Home Page
 ![image](https://user-images.githubusercontent.com/49899381/97651911-3fa41080-1a98-11eb-8618-cc39b35af132.png)
