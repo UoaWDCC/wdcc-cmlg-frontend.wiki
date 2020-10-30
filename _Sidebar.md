@@ -1,3 +1,4 @@
 - [Home](https://github.com/UoaWDCC/WDCC_COVID-19_Multilingual_Glossary_Frontend/wiki)
   - [Journey](https://github.com/UoaWDCC/WDCC_COVID-19_Multilingual_Glossary_Frontend/wiki/Journey)
 - [Useful Documents](https://github.com/UoaWDCC/WDCC_COVID-19_Multilingual_Glossary_Frontend/wiki/Useful-Documents)
+- [Dark Mode](https://github.com/UoaWDCC/WDCC_COVID-19_Multilingual_Glossary_Frontend/wiki/Dark-Mode)
