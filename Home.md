@@ -19,7 +19,7 @@ We also provide darkmode for the webstie.
 
 #### About Us Page
 
-![AboutUsPage](https://user-images.githubusercontent.com/49899381/96953840-b2efd480-1524-11eb-913f-6ad2ed3862bd.png)
+![AboutUsPage](https://user-images.githubusercontent.com/49899381/97874344-d18b7200-1d53-11eb-86e0-22afc30080ad.png)
 
 ## BackEnd API
 The BackEnd API is used only in the SearchPage, to restrive all the data from the database.
