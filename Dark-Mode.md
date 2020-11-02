@@ -1,9 +1,9 @@
 
 ## Home Page
-![image](https://user-images.githubusercontent.com/49899381/97651911-3fa41080-1a98-11eb-8618-cc39b35af132.png)
+![welcome](https://user-images.githubusercontent.com/49899381/97873927-3d210f80-1d53-11eb-892e-2a61af113c8e.png)
 
 ## Search Page
-![image](https://user-images.githubusercontent.com/49899381/97652046-7da13480-1a98-11eb-9155-6425835169c4.png)
+![search](https://user-images.githubusercontent.com/49899381/97874049-680b6380-1d53-11eb-935c-6b0140f48527.png)
 
 ## About Us Page
-![image](https://user-images.githubusercontent.com/49899381/97652104-9a3d6c80-1a98-11eb-8f59-aefd008cdec4.png)
+![aboutus](https://user-images.githubusercontent.com/49899381/97874082-7194cb80-1d53-11eb-8298-5ebdfeb7c187.png)
