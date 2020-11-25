@@ -44,4 +44,4 @@ if ( this.state.rowsPerPage !== "all" ) {
 Currently we load all the data in the frontend and cache it no matter which display mode the user choose. Besided, for sorting the data, we also doing in the frontend. Based on the suggestion of professional tutor, the current design is not good enough. <br>
 * It will be better to send the request to backend API when ever the page is changed.
 * It is also better to do the sorting on the back-end and send request every time sorting is needed by using lazy loading approach.   
-
+* When searching for related words, it is better to only search under languages displayed. e.g. If the user types "covid" and only "English" is selected, we should only search for English words that contain "covid". 
